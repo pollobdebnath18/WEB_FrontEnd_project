@@ -606,3 +606,15 @@ hr {
     margin-top: 10px;
   }
 }
+
+/* add css by pollob */
+.feature-add{
+  width: 1200px;
+  height: 500px;
+  background-color: gray;
+  border-radius: 20px;
+  margin-left: 30px;
+}
+.feature-add div{
+  padding: 20px;
+}
